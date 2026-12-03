@@ -1,2 +1,1 @@
 id,slot_key,status,headline,video_hash,music_path,media_id,permalink,error,created,updated
-1,2026-12-03-evening,failed,ChatGPT for financial modeling and earnings call analysis,3b11217ba881128561474ed4f99dcb51db117256,/home/runner/work/AI-Reel-Agent/AI-Reel-Agent/media/music/phonk 08.mp3,,,"Resumable upload failed: HTTP 400 {""debug_info"":{""retriable"":false,""type"":""ProcessingFailedError"",""message"":""Request processing failed""}}",2026-12-03T12:34:24+00:00,2026-12-03T12:35:13+00:00
