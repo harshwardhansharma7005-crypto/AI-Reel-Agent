@@ -1,2 +1,1 @@
 id,slot_key,status,headline,video_hash,music_path,media_id,permalink,error,created,updated
-1,2026-12-08-manual-051725,failed,Hand-drawn animation in a chess-like board game,1bb7d3faeef0ce7fcef97330c12db48ea21b761f,/home/runner/work/AI-Reel-Agent/AI-Reel-Agent/media/music/phonk 06.mp3,,,"Resumable upload failed: HTTP 400 {""debug_info"":{""retriable"":false,""type"":""ProcessingFailedError"",""message"":""Request processing failed""}}",2026-12-07T23:47:49+00:00,2026-12-07T23:48:56+00:00
