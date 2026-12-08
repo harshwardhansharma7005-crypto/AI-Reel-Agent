@@ -1,1 +1,2 @@
 id,slot_key,status,headline,video_hash,music_path,media_id,permalink,error,created,updated
+1,2026-12-08-morning,failed,Connect ChatGPT to small business tools,95853c2eb61be814819199fc5489d5d09a0b4636,/home/runner/work/AI-Reel-Agent/AI-Reel-Agent/media/music/phonk 07.mp3,,,"Resumable upload failed: HTTP 400 {""debug_info"":{""retriable"":false,""type"":""ProcessingFailedError"",""message"":""Request processing failed""}}",2026-12-08T06:13:54+00:00,2026-12-08T06:14:40+00:00
