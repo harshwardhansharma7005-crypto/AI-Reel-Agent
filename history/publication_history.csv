@@ -1,2 +1,2 @@
 id,slot_key,status,headline,video_hash,music_path,media_id,permalink,error,created,updated
-1,2026-12-14-manual-005238,published,Generating a 3D Lisbon tram model with GPT-6.1,0cb5908d133d83fda8ad5fc753b2bebe13d77d94,/home/runner/work/AI-Reel-Agent/AI-Reel-Agent/media/music/phonk 09.mp3,18138588298739649,https://www.instagram.com/reel/Dg5nuoSzCM7/,,2026-12-13T19:22:52+00:00,2026-12-13T19:23:40+00:00
+1,2026-12-14-morning,failed,ChatGPT for financial services earnings call analysis,3b11217ba881128561474ed4f99dcb51db117256,/home/runner/work/AI-Reel-Agent/AI-Reel-Agent/media/music/phonk 09.mp3,,,Gave up after 3 attempts: HTTP 500 code=1 An unknown error has occurred.,2026-12-14T05:16:39+00:00,2026-12-14T05:18:16+00:00
