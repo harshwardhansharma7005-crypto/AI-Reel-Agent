@@ -1,2 +1,2 @@
 id,slot_key,status,headline,video_hash,music_path,media_id,permalink,error,created,updated
-1,2026-12-28-evening,failed,Control every pixel in your video edits,e709f4237e0136dc969cde7dc2e6c052d73bd09c,/home/runner/work/AI-Reel-Agent/AI-Reel-Agent/media/music/phonk 06.mp3,,,"Resumable upload failed: HTTP 400 {""debug_info"":{""retriable"":false,""type"":""ProcessingFailedError"",""message"":""Request processing failed""}}",2026-12-28T13:37:38+00:00,2026-12-28T13:38:32+00:00
+1,2026-12-29-manual-021619,published,Generate burger ads with GPT Image 2.6,6dd88c7d9f25bacc395299f6aa0ce50ab0aa0057,/home/runner/work/AI-Reel-Agent/AI-Reel-Agent/media/music/phonk 09.mp3,18139830913856102,https://www.instagram.com/reel/DhgZPS5hOdk/,,2026-12-28T20:46:32+00:00,2026-12-28T20:47:27+00:00
